@@ -2,12 +2,12 @@
 
 Marketing site for **Global Equity Capital Ltd.**, a Colorado corporation.
 
-Live site: https://itlingmao-itcat.github.io/helix-tech-website/
+Live site: https://helix-tech-website.abroad186.workers.dev
 
 ## Stack
 
 - Next.js (App Router) + TypeScript
-- Static export for GitHub Pages
+- Static export for Cloudflare Workers
 
 ## Develop
 
